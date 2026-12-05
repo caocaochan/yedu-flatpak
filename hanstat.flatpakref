@@ -1,0 +1,9 @@
+[Flatpak Ref]
+Title=夜读
+Name=io.github.caocaochan.hanstat
+Branch=stable
+Url=https://caocaochan.github.io/yedu-flatpak/repo
+IsRuntime=false
+SuggestRemoteName=hanstat
+RuntimeRepo=https://dl.flathub.org/repo/flathub.flatpakrepo
+GPGKey=mDMEaw6myRYJKwYBBAHaRw8BAQdAEbGYmlTU0YW1+jOivHwiRT99BYuJlBnXKIZqe4FKzjy0NOWknOivuyBGbGF0cGFrIDxjYW9jYW9jaGFuQHVzZXJzLm5vcmVwbHkuZ2l0aHViLmNvbT6IkAQTFgoAOBYhBK08HnrP57uY3k8Fcfsx54IylORuBQJrDqbJAhsDBQsJCAcCBhUKCQgLAgQWAgMBAh4BAheAAAoJEPsx54IylORuPg0BAKhNFQTF8pMvOjZfwbvApFvMjTnHEBD2mkyqgEBRTZl6AP9dFxagLNuVR+Putrw7mGTRsrRu1T2F870/7WLqFJkuAw==
